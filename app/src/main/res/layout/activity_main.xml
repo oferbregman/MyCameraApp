@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <!-- 1. מקום להצגת התמונה -->
+    <ImageView
+        android:id="@+id/ivImage"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:background="#EEEEEE"
+        android:scaleType="fitCenter"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- 2. הודעת סטטוס -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="המתנה לפעולה..."
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- 3. כפתורים -->
+    <Button
+        android:id="@+id/btnCamera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="צלם תמונה 📷" />
+
+    <Button
+        android:id="@+id/btnGallery"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="בחר מהגלריה 🖼️" />
+
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FF5252"
+        android:text="נקה תמונה 🗑️" />
+
+</LinearLayout>
